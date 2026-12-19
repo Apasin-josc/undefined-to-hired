@@ -29,3 +29,8 @@ class Solution {
 const solution = new Solution();
 console.log(solution.isAnagram("racecar", "carrace"));
 console.log(solution.isAnagram("jar", "jam"));
+
+/*
+T: O(n) - we need to iterate one time over the maps to know if they are a valid anagram
+S: O(n) - the maps costs extra memory
+*/
