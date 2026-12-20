@@ -21,3 +21,8 @@ class Solution {
 const solution = new Solution();
 console.log(solution.twoSum([2, 7, 9, 11], 9));
 console.log(solution.twoSum([2, 7, 9, 11], 1));
+
+/*
+T: O(n) - we need to iterate one time over the array of nums
+S: O(n) - the maps costs extra memory
+*/
