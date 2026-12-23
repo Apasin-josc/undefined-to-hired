@@ -56,3 +56,8 @@ console.log(findErrorNums([1, 2, 2, 4]));
 console.log(findErrorNums([1, 2, 3, 4, 5, 6, 6, 7]));
 console.log(findErrorNums([1, 1]));
 console.log(findErrorNums([2, 2]));
+
+/*
+T: O(n)
+S: O(n)
+*/
